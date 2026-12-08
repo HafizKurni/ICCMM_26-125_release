@@ -1,0 +1,9 @@
+model,conv_layers,parameters
+CNN-A (2 conv),2,522442
+CNN-B (4 conv),4,1849066
+CNN-C (6 conv),6,4108362
+CNN-A-wide (2 conv),2,4105052
+CNN-C-slim (6 conv),6,528885
+LeNet-5,2,61706
+ResNet-18 (small input),20,11172810
+MobileNetV2 (0.5),52,700202

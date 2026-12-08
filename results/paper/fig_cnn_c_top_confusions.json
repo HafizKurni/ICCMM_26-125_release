@@ -1,0 +1,62 @@
+[
+  {
+    "true": 9,
+    "pred": 4,
+    "count": 5
+  },
+  {
+    "true": 1,
+    "pred": 7,
+    "count": 5
+  },
+  {
+    "true": 4,
+    "pred": 9,
+    "count": 3
+  },
+  {
+    "true": 7,
+    "pred": 1,
+    "count": 3
+  },
+  {
+    "true": 6,
+    "pred": 8,
+    "count": 2
+  },
+  {
+    "true": 2,
+    "pred": 7,
+    "count": 2
+  },
+  {
+    "true": 8,
+    "pred": 3,
+    "count": 2
+  },
+  {
+    "true": 2,
+    "pred": 1,
+    "count": 1
+  },
+  {
+    "true": 2,
+    "pred": 0,
+    "count": 1
+  },
+  {
+    "true": 8,
+    "pred": 1,
+    "count": 1
+  },
+  {
+    "true": 6,
+    "pred": 5,
+    "count": 1
+  },
+  {
+    "true": 7,
+    "pred": 2,
+    "count": 1
+  }
+]

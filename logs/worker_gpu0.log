@@ -1,0 +1,62 @@
+[gpu0] start cnn_a_wide seed=2 frac=1.0
+[gpu0] finish cnn_a_wide seed=2 frac=1.0 rc=0
+[gpu0] start cnn_c seed=3 frac=1.0
+[gpu0] start cnn_a_wide seed=3 frac=1.0
+[gpu0] finish cnn_c seed=3 frac=1.0 rc=0
+[gpu0] start cnn_a_wide seed=4 frac=1.0
+[gpu0] finish cnn_a_wide seed=3 frac=1.0 rc=0
+[gpu0] start mobilenetv2s seed=4 frac=1.0
+[gpu0] finish cnn_a_wide seed=4 frac=1.0 rc=0
+[gpu0] start resnet18s seed=2 frac=1.0
+[gpu0] finish resnet18s seed=2 frac=1.0 rc=0
+[gpu0] start resnet18s seed=3 frac=1.0
+[gpu0] finish resnet18s seed=3 frac=1.0 rc=0
+[gpu0] start cnn_a seed=4 frac=1.0
+[gpu0] finish mobilenetv2s seed=4 frac=1.0 rc=0
+[gpu0] start cnn_b seed=4 frac=1.0
+[gpu0] finish cnn_a seed=4 frac=1.0 rc=0
+[gpu0] start cnn_c_slim seed=4 frac=1.0
+[gpu0] finish cnn_b seed=4 frac=1.0 rc=0
+[gpu0] start lenet5 seed=2 frac=1.0
+[gpu0] finish lenet5 seed=2 frac=1.0 rc=0
+[gpu0] start cnn_c seed=0 frac=0.50
+[gpu0] finish cnn_c_slim seed=4 frac=1.0 rc=0
+[gpu0] start cnn_c seed=0 frac=0.25
+[gpu0] finish cnn_c seed=0 frac=0.50 rc=0
+[gpu0] start cnn_c seed=1 frac=0.25
+[gpu0] finish cnn_c seed=0 frac=0.25 rc=0
+[gpu0] start cnn_c seed=0 frac=0.10
+[gpu0] finish cnn_c seed=0 frac=0.10 rc=0
+[gpu0] start cnn_c seed=2 frac=0.10
+[gpu0] finish cnn_c seed=1 frac=0.25 rc=0
+[gpu0] start cnn_a_wide seed=0 frac=0.50
+[gpu0] finish cnn_c seed=2 frac=0.10 rc=0
+[gpu0] start cnn_a_wide seed=0 frac=0.25
+[gpu0] finish cnn_a_wide seed=0 frac=0.50 rc=0
+[gpu0] start cnn_a_wide seed=1 frac=0.25
+[gpu0] finish cnn_a_wide seed=0 frac=0.25 rc=0
+[gpu0] start cnn_a_wide seed=2 frac=0.25
+[gpu0] finish cnn_a_wide seed=1 frac=0.25 rc=0
+[gpu0] start cnn_a seed=0 frac=0.50
+[gpu0] finish cnn_a_wide seed=2 frac=0.25 rc=0
+[gpu0] start cnn_a seed=1 frac=0.50
+[gpu0] finish cnn_a seed=0 frac=0.50 rc=0
+[gpu0] start cnn_a seed=1 frac=0.25
+[gpu0] finish cnn_a seed=1 frac=0.50 rc=0
+[gpu0] start cnn_a seed=0 frac=0.10
+[gpu0] finish cnn_a seed=0 frac=0.10 rc=0
+[gpu0] start cnn_a seed=2 frac=0.10
+[gpu0] finish cnn_a seed=1 frac=0.25 rc=0
+[gpu0] start cnn_c_slim seed=0 frac=0.50
+[gpu0] finish cnn_a seed=2 frac=0.10 rc=0
+[gpu0] start cnn_c_slim seed=0 frac=0.25
+[gpu0] finish cnn_c_slim seed=0 frac=0.25 rc=0
+[gpu0] start cnn_c_slim seed=1 frac=0.25
+[gpu0] finish cnn_c_slim seed=0 frac=0.50 rc=0
+[gpu0] start cnn_c_slim seed=0 frac=0.10
+[gpu0] finish cnn_c_slim seed=1 frac=0.25 rc=0
+[gpu0] start cnn_c_slim seed=2 frac=0.10
+[gpu0] finish cnn_c_slim seed=0 frac=0.10 rc=0
+[gpu0] queue empty, exiting
+[gpu0] finish cnn_c_slim seed=2 frac=0.10 rc=0
+[gpu0] queue empty, exiting

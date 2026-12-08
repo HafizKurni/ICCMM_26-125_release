@@ -1,0 +1,14 @@
+{
+  "n_images": 89470,
+  "exact_duplicate_groups": 1,
+  "images_in_exact_duplicate_groups": 2,
+  "near_duplicate_pairs": 191,
+  "images_in_any_duplicate_group": 371,
+  "share_in_duplicate_groups": 0.004146641332290153,
+  "label_conflict_groups": 0,
+  "images_with_label_conflict": 0,
+  "near_threshold_mean_abs_pixel": 2.0,
+  "images_identical_to_official_MNIST_test": 10000,
+  "images_identical_to_official_MNIST_train": 60000,
+  "images_kept_after_audit": 89470
+}

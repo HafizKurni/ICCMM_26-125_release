@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the accompanying paper."
+title: "ICCMM 26-125 re-run: controlled CNN depth and capacity benchmark on extended MNIST"
+abstract: >-
+  Code, split files, per-run training logs and test-set predictions for eight
+  convolutional architectures trained under one fixed protocol on an
+  89,470-image extended MNIST digit dataset (40 main runs, 36 training-size runs).
+type: software
+license: MIT
+date-released: 2026-12-09
+authors:
+  - family-names: "TBD"
+    given-names: ""
+    note: "Complete author list from the manuscript before publishing"

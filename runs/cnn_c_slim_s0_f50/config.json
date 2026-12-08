@@ -1,0 +1,42 @@
+{
+  "model": "cnn_c_slim",
+  "seed": 0,
+  "train_fraction": 0.5,
+  "n_train": 35791,
+  "n_val": 8944,
+  "n_test": 8946,
+  "params": 528885,
+  "hp": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "max_epochs": 50,
+    "lr_plateau_factor": 0.5,
+    "lr_plateau_patience": 3,
+    "early_stop_patience": 8,
+    "monitor": "val_loss",
+    "aug_rotation_deg": 10.0,
+    "aug_translate_frac": 0.1,
+    "aug_scale": [
+      0.9,
+      1.1
+    ],
+    "conv_dropout": 0.25,
+    "fc_dropout": 0.5
+  },
+  "width_multiplier": 0.16210937500886763,
+  "epochs_run": 50,
+  "best_epoch": 50,
+  "train_seconds": 155.06965017318726,
+  "test_accuracy": 0.9937402190923318,
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+  }
+}
